@@ -15,7 +15,7 @@
     t.src=v;s=b.getElementsByTagName(e)[0];
     s.parentNode.insertBefore(t,s)}(window, document,'script',
     'https://connect.facebook.net/en_US/fbevents.js');
-    fbq('init', '1347934656659677'); 
+    fbq('init', '1347934656659677'); // YOUR PIXEL ID
     fbq('track', 'PageView');
     </script>
     <noscript><img height="1" width="1" style="display:none"
@@ -51,20 +51,8 @@
             text-align: center;
             position: relative;
             border: 2px solid #222;
-            /* Glowing effect inspired by your image */
-            box-shadow: 0 0 30px rgba(164, 255, 0, 0.1), 0 0 60px rgba(0, 210, 255, 0.1);
+            box-shadow: 0 0 30px rgba(164, 255, 0, 0.15), 0 0 60px rgba(0, 210, 255, 0.15);
             overflow: hidden;
-        }
-
-        /* Lightning effect lines */
-        .card::before {
-            content: '';
-            position: absolute;
-            top: -2px; left: -2px; right: -2px; bottom: -2px;
-            background: linear-gradient(45deg, var(--neon-green), transparent, var(--electric-blue));
-            z-index: -1;
-            border-radius: 40px;
-            opacity: 0.3;
         }
 
         .profile-container {
@@ -83,7 +71,7 @@
             display: flex;
             align-items: center;
             justify-content: center;
-            box-shadow: 0 0 20px rgba(164, 255, 0, 0.4);
+            box-shadow: 0 0 25px rgba(164, 255, 0, 0.5);
         }
 
         .profile-img {
@@ -96,12 +84,11 @@
 
         h1 {
             font-weight: 900;
-            font-size: 32px;
+            font-size: 30px;
             margin: 10px 0 5px;
             color: #ffffff;
             text-transform: uppercase;
             letter-spacing: -1px;
-            text-shadow: 0 0 10px rgba(255,255,255,0.2);
         }
 
         .sub-text {
@@ -132,9 +119,8 @@
             text-transform: uppercase;
         }
 
-        .cta-button:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 15px 30px rgba(164, 255, 0, 0.3);
+        .cta-button:active {
+            transform: scale(0.96);
         }
 
         .tg-icon {
@@ -153,15 +139,15 @@
 
         .stat-item {
             background: rgba(255,255,255,0.05);
-            padding: 10px;
+            padding: 12px;
             border-radius: 12px;
-            border: 1px solid #222;
+            border: 1px solid #333;
         }
 
         .stat-value {
             display: block;
             font-weight: 800;
-            color: var(--electric-blue);
+            color: var(--neon-green);
             font-size: 18px;
         }
 
@@ -171,20 +157,20 @@
             text-transform: uppercase;
         }
 
-        .trust-badge {
+        .footer-text {
             margin-top: 25px;
             font-size: 12px;
-            color: #aaa;
+            color: #666;
+            text-transform: uppercase;
             letter-spacing: 1px;
         }
 
         .ads-by-aj {
             margin-top: 30px;
-            color: #444;
+            color: #333;
             text-decoration: none;
             font-size: 11px;
             font-weight: 600;
-            text-transform: uppercase;
         }
     </style>
 </head>
@@ -197,11 +183,11 @@
             </div>
         </div>
         
-        <h1>YADUVEER</h1>
-        <p class="sub-text">Jai Club Official</p>
+        <h1>YADUVEER JAICLUB</h1>
+        <p class="sub-text">Official Telegram Channel</p>
 
         <button onclick="handleJoin()" class="cta-button">
-            Join Telegram
+            🚀 Join Now Free
             <svg class="tg-icon" viewBox="0 0 24 24"><path d="M12,2L2,21L12,17L22,21L12,2Z"/></svg>
         </button>
 
@@ -211,13 +197,13 @@
                 <span class="stat-label">Accuracy</span>
             </div>
             <div class="stat-item">
-                <span class="stat-value">24/7</span>
-                <span class="stat-label">Support</span>
+                <span class="stat-value">INSTANT</span>
+                <span class="stat-label">Updates</span>
             </div>
         </div>
 
-        <div class="trust-badge">
-            ⚡ POWERED BY REAL-TIME DATA ⚡
+        <div class="footer-text">
+            No Fees | No Spam | Trusted Channel
         </div>
     </div>
 
@@ -225,12 +211,15 @@
 
     <script>
     function handleJoin() {
+        // TRIGGER SUBSCRIBE EVENT
         if(typeof fbq !== 'undefined') {
-            fbq('track', 'Lead'); 
+            fbq('track', 'Subscribe'); 
         }
+        
+        // REDIRECT TO TELEGRAM
         setTimeout(function() {
             window.location.href = "https://t.me/+MbXv8iAPe2BlYjY1";
-        }, 300);
+        }, 350);
     }
     </script>
 
